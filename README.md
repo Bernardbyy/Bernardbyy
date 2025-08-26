@@ -17,7 +17,7 @@
 <!-- DATA SCIENCE/ ML / DL SECTION-->
 <div style="color: #ff4757; font-size: 24px; border-bottom: 2px solid #ff4757; display: inline-block; padding-bottom: 5px;">Data Science / Machine Learning / Deep Learning Related 🔎🧬</div>
 <ul style="list-style: none; padding: 0;">
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/ResumeParser-LLM" style="color: white;">Researcher Agent w/ CrewAI</a></li>
+    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/ResearchAgent" style="color: white;">Researcher Agent w/ CrewAI</a></li>
     <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/ResumeParser-LLM" style="color: white;">Resume Parser and Job Matching w/ Deepseek-V3-0324</a></li>
     <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/RAG" style="color: white;">CelcomDigi Internal Knowledge Assistant (RAG) w/ Qwen0.6B</a></li>
     <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/FaceCountingAppMTCNN" style="color: white;">Face Detection and Counting w/ MTCNN and Image Processing</a></li>
