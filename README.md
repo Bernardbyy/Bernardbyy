@@ -9,8 +9,6 @@
 
 - 📫 How to reach me **bernardbyy@gmail.com**
 
-- ⚡ Fun fact **I am very socialble!**
-
 <!-- Adding My Projects Section -->
 <h2 style="color: #ff4757; margin-top: 20px;">📁 My Projects</h2>
 
