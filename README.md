@@ -5,7 +5,7 @@
 
 - 🔭 I've concluded my internship at an eKYC company in the Fintech Industry to prevent against visual presentation attacks.   
 
-- 💬 Ask me about How Your Raw Data can be turn into **Actionable Insights!!**
+- 💬 Ask me about AI Agent Use Cases!
 
 - 📫 How to reach me **bernardbyy@gmail.com**
 
