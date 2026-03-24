@@ -1,5 +1,5 @@
 <h1 align="center">Hi there👋, I'm Bernard</h1>
-<h3 align="center">A Final Year Try Hard Data Science Student. Studying in TARUMT Penang</h3>
+<h3 align="center">An AI Engineer that calls model providers APIs and provides those LLMs with tools</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bernardbyy&label=Profile%20views&color=0e75b6&style=flat" alt="bernardbyy" /> </p>
 
