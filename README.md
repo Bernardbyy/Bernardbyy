@@ -1,9 +1,11 @@
 <h1 align="center">Hi there👋, I'm Bernard</h1>
-<h3 align="center">An AI Engineer that calls model providers APIs and provides those LLMs with tools</h3>
+<h3 align="center">An AI Engineer who builds agents that fit into real business workflows, privately and safely</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bernardbyy&label=Profile%20views&color=0e75b6&style=flat" alt="bernardbyy" /> </p>
 
-- 🔭 I've concluded my internship at an eKYC company in the Fintech Industry to prevent against visual presentation attacks.   
+- 🔭 I build AI agents, document assistants and privacy tools for enterprise teams, from architecture to production.
+
+- 🛡️ I care about the parts that make AI usable at work: guardrails, evaluation, observability and cost.
 
 - 💬 Ask me about AI Agent Use Cases!
 
@@ -12,38 +14,23 @@
 <!-- Adding My Projects Section -->
 <h2 style="color: #ff4757; margin-top: 20px;">📁 My Projects</h2>
 
-<!-- DATA SCIENCE/ ML / DL SECTION-->
-<div style="color: #ff4757; font-size: 24px; border-bottom: 2px solid #ff4757; display: inline-block; padding-bottom: 5px;">Data Science / Machine Learning / Deep Learning Related 🔎🧬</div>
+<!-- FEATURED SECTION-->
+<h3>Featured Work 🚀</h3>
 <ul style="list-style: none; padding: 0;">
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/ResearchAgent" style="color: white;">Researcher Agent w/ CrewAI</a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/ResumeParser-LLM" style="color: white;">Resume Parser and Job Matching w/ Deepseek-V3-0324</a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/RAG" style="color: white;">CelcomDigi Internal Knowledge Assistant (RAG) w/ Qwen0.6B</a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/FaceCountingAppMTCNN" style="color: white;">Face Detection and Counting w/ MTCNN and Image Processing</a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/CIFAR10-ImageClassfication" style="color: white;">CIFAR10-Image Classification w/ MobileNetV2 and DenseNet-121 </a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/BahasaRojakSentimentAnalysis" style="color: white;">Bahasa Rojak Sentiment Analysis w/ downstreamed Cross Lingual Model XLM-RoBERTa (XLM-T)</a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/SpotifyMusicClassifier" style="color: white;">Spotify Music Preference Classifier w/ XGB, GNB, RF and Stacking</a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/USD-EURCurrencyPairPrediction" style="color: white;">USD/EUR Curreny Pair Prediction w/ ARIMA, SARIMA, and LSTM</a></li>
+    <li style="margin-top: 10px; font-size: 18px;"><b>AI Reporting Agents</b>: a team of agents that answers executives' business questions in chat with tables and charts, behind input and output guardrails. <i>LangGraph · FastAPI · OpenAI</i></li>
+    <li style="margin-top: 10px; font-size: 18px;"><b>DocSanitizer</b>: finds and masks personal data in documents before they reach public AI tools, keeping the original file format. <i>Python · Microsoft Presidio</i></li>
+    <li style="margin-top: 10px; font-size: 18px;"><b>Manual HelpDesk</b>: a support assistant that answers only from the product manual and cites every section it used. 98 to 100% retrieval hit rate on a 50-question test, about $0.002 per question. <i>LangGraph · Claude · FastAPI · Next.js</i></li>
+    <li style="margin-top: 10px; font-size: 18px;"><b>Enterprise AI Platform</b>: architecture for a governed AI platform on Azure, with Entra ID sign-in, API Management metering, Key Vault secrets and full tracing. <i>Azure OpenAI · API Management · AI Search</i></li>
+    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/MeetingAI" style="color: white;"><b>MeetingAI</b></a>: an offline meeting recorder that writes editable minutes on local models, plus a Teams bot that joins meetings and posts the summary. <i>Whisper · Ollama · Azure</i></li>
+    <li style="margin-top: 10px; font-size: 18px;"><b>Document Landmark Detection</b>: replaced template matching for ID documents across 7 document types. Inference went from 808 ms to 99 ms, with 45% fewer false rejections. <i>YOLOv11 · Falcon · Docker</i></li>
 </ul>
 
-<!-- DATA MANAGEMENT SECTION-->
-<div style="color: #ff4757; font-size: 24px; border-bottom: 2px solid #ff4757; display: inline-block; padding-bottom: 5px;">Data Management Related 🗄️</div>
-<ul style="list-style: none; padding: 0;">
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/AmazonStockPriceVisualization/tree/main" style="color: white;">Real-Time Amazon Stock Price Visualization w/ Kafka</a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/MicrosoftNorthwindDatawarehouse" style="color: white;">Microsoft Northwind Data Warehouse Project</a></li>
-</ul>
+<sub>Most of these were built for employers and clients, so their code is private. Write-ups are on my portfolio.</sub>
 
-<!-- DEVELOPMENT RELATED SECTION-->
-<div style="color: #ff4757; font-size: 24px; border-bottom: 2px solid #ff4757; display: inline-block; padding-bottom: 5px;">Development Related 📲🌐</div>
+<!-- EXTRA SECTION-->
+<h3>Extra ✨</h3>
 <ul style="list-style: none; padding: 0;">
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/DebtDecoder" style="color: white;">Personal Finance Kotlin Android App </a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/BurgerWebsite" style="color: white;">Burger Restaurant Website w/ HTML, CSS and Javascript</a></li>
-</ul>
-
-<!-- FUNDAMENTALS SECTION-->
-<div style="color: #ff4757; font-size: 24px; border-bottom: 2px solid #ff4757; display: inline-block; padding-bottom: 5px;">Fundamentals 🍼</div>
-<ul style="list-style: none; padding: 0;">
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/TutorManagementModule" style="color: white;">Tutor Management Module w/ Doubly Linked List and Bubble Sort</a></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/RestaurantReservationSystem" style="color: white;">Restaurant Reservation System w/ C++</a></li>
+    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/LeadGeneration" style="color: white;"><b>Boondly CRM</b></a>: lead generation CRM with Google Places search, email outreach and an AI assistant you can ask in plain language. <a href="https://lead-generation-ivory-psi.vercel.app">Live demo</a></li>
 </ul>
 
 <h3 align="left">Connect with me:</h3>
@@ -53,53 +40,36 @@
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
-<h3>Machine Learning & Data Science</h3>
+<h3>AI & Agents</h3>
 <p>
-  <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="40" height="40" /> Arduino
-  <img src="https://www.chartjs.org/media/logo-title.svg" alt="Chart.js" width="40" height="40" /> Chart.js
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="Matlab" width="40" height="40" /> Matlab
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" /> Pandas
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="40" height="40" /> PyTorch
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="40" height="40" /> Scikit-learn
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" width="40" height="40" /> Seaborn
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="40" height="40" /> TensorFlow
-  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="40" height="40" /> OpenCV
-</p>
-
-<h3>Mobile Development</h3>
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="Android" width="40" height="40" /> Android
-  <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="Kotlin" width="40" height="40" /> Kotlin
-  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40" /> Firebase
-</p>
-
-<h3>Web Development</h3>
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40" /> Bootstrap
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40" /> CSS3
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40" /> Figma
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40" /> HTML5
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" /> JavaScript
-</p>
-
-<h3>Database Technologies</h3>
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40" /> MySQL
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" height="40" /> SQLite
-</p>
-
-<h3>Other Technologies</h3>
-<p>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" /> Git
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" /> Python
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" /> C++
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40" /> C#
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40" /> Java
-  <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Kafka" width="40" height="40" /> Kafka
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40" /> PyTorch
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" alt="Hugging Face" width="40" height="40" /> Hugging Face
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ollama/ollama-original.svg" alt="Ollama" width="40" height="40" /> Ollama
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claude/claude-original.svg" alt="Claude" width="40" height="40" /> Claude
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="40" height="40" /> OpenCV
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="40" height="40" /> Scikit-learn
+</p>
+<p>LangGraph · CrewAI · OpenAI · Langfuse · RAG · Whisper</p>
+
+<h3>Backend & Cloud</h3>
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40" /> FastAPI
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40" /> Docker
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="40" height="40" /> Azure
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="40" height="40" /> Google Cloud
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40" /> Git
 </p>
 
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bernardbyy&show_icons=true&locale=en&layout=compact" alt="bernardbyy" /></p>
+<h3>Web & Data</h3>
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40" /> Next.js
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40" /> React
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" /> JavaScript
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" /> Pandas
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40" /> MySQL
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="Kafka" width="40" height="40" /> Kafka
+</p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bernardbyy&show_icons=true&locale=en" alt="bernardbyy" /></p>
 
