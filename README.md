@@ -14,15 +14,25 @@
 <!-- Adding My Projects Section -->
 <h2 style="color: #ff4757; margin-top: 20px;">📁 My Projects</h2>
 
-<!-- FEATURED SECTION-->
-<h3>Featured Work 🚀</h3>
+<!-- AGENTS SECTION -->
+<h3>AI Agents and Assistants 🤖</h3>
 <ul style="list-style: none; padding: 0;">
-    <li style="margin-top: 10px; font-size: 18px;"><b>AI Reporting Agents</b>: a team of agents that answers executives' business questions in chat with tables and charts, behind input and output guardrails. <i>LangGraph · FastAPI · OpenAI</i></li>
-    <li style="margin-top: 10px; font-size: 18px;"><b>DocSanitizer</b>: finds and masks personal data in documents before they reach public AI tools, keeping the original file format. <i>Python · Microsoft Presidio</i></li>
-    <li style="margin-top: 10px; font-size: 18px;"><b>Manual HelpDesk</b>: a support assistant that answers only from the product manual and cites every section it used. 98 to 100% retrieval hit rate on a 50-question test, about $0.002 per question. <i>LangGraph · Claude · FastAPI · Next.js</i></li>
-    <li style="margin-top: 10px; font-size: 18px;"><b>Enterprise AI Platform</b>: architecture for a governed AI platform on Azure, with Entra ID sign-in, API Management metering, Key Vault secrets and full tracing. <i>Azure OpenAI · API Management · AI Search</i></li>
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/MeetingAI" style="color: white;"><b>MeetingAI</b></a>: an offline meeting recorder that writes editable minutes on local models, plus a Teams bot that joins meetings and posts the summary. <i>Whisper · Ollama · Azure</i></li>
-    <li style="margin-top: 10px; font-size: 18px;"><b>Document Landmark Detection</b>: replaced template matching for ID documents across 7 document types. Inference went from 808 ms to 99 ms, with 45% fewer false rejections. <i>YOLOv11 · Falcon · Docker</i></li>
+    <li style="margin-top: 10px; font-size: 18px;"><b>AI Reporting Agents</b>: a team of agents that answers executives' business questions in chat with tables and charts, behind input and output guardrails.<br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" height="22" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" height="22" /> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langgraph-dark.svg" /><img src="assets/icons/langgraph-light.svg" alt="LangGraph" title="LangGraph" width="22" height="22" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/openai-dark.svg" /><img src="assets/icons/openai-light.svg" alt="OpenAI" title="OpenAI" width="22" height="22" /></picture></li>
+    <li style="margin-top: 10px; font-size: 18px;"><b>Manual HelpDesk</b>: a support assistant that answers only from the product manual and cites every section it used. 98 to 100% retrieval hit rate on a 50-question test, about $0.002 per question.<br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" height="22" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" height="22" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claude/claude-original.svg" alt="Claude" title="Claude" height="22" /> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" height="22" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langgraph-dark.svg" /><img src="assets/icons/langgraph-light.svg" alt="LangGraph" title="LangGraph" width="22" height="22" /></picture> <img src="assets/icons/rag.svg" alt="RAG" title="RAG" width="22" height="22" /></li>
+    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/MeetingAI" style="color: white;"><b>MeetingAI</b></a>: an offline meeting recorder that writes editable minutes on local models, plus a Teams bot that joins meetings and posts the summary.<br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" height="22" /> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ollama-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ollama/ollama-original.svg" alt="Ollama" title="Ollama" height="22" /></picture> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" title="Azure" height="22" /> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/openai-dark.svg" /><img src="assets/icons/openai-light.svg" alt="Whisper" title="Whisper" width="22" height="22" /></picture></li>
+</ul>
+
+<!-- PRIVACY AND PLATFORM SECTION -->
+<h3>Enterprise Privacy and Platform Solutions 🛡️</h3>
+<ul style="list-style: none; padding: 0;">
+    <li style="margin-top: 10px; font-size: 18px;"><b>DocSanitizer</b>: finds and masks personal data in documents before they reach public AI tools, keeping the original file format.<br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" height="22" /> <img src="assets/icons/presidio.svg" alt="Microsoft Presidio" title="Microsoft Presidio" width="22" height="22" /></li>
+    <li style="margin-top: 10px; font-size: 18px;"><b>Enterprise AI Platform</b>: architecture for a governed AI platform on Azure, with Entra ID sign-in, API Management metering, Key Vault secrets and full tracing.<br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" title="Azure" height="22" /> <img src="assets/icons/azure-openai.svg" alt="Azure OpenAI" title="Azure OpenAI" width="22" height="22" /> <img src="assets/icons/api-management.svg" alt="API Management" title="API Management" width="22" height="22" /> <img src="assets/icons/azure-ai-search.svg" alt="Azure AI Search" title="Azure AI Search" width="22" height="22" /></li>
+</ul>
+
+<!-- COMPUTER VISION SECTION -->
+<h3>Computer Vision 👁️</h3>
+<ul style="list-style: none; padding: 0;">
+    <li style="margin-top: 10px; font-size: 18px;"><b>Document Landmark Detection</b>: replaced template matching for ID documents across 7 document types. Inference went from 808 ms to 99 ms, with 45% fewer false rejections.<br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" height="22" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" height="22" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="22" /> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ultralytics-dark.svg" /><img src="assets/icons/ultralytics-light.svg" alt="YOLOv11 (Ultralytics)" title="YOLOv11 (Ultralytics)" width="22" height="22" /></picture> <img src="assets/icons/falcon.svg" alt="Falcon" title="Falcon" width="22" height="22" /></li>
 </ul>
 
 <sub>Most of these were built for employers and clients, so their code is private. Write-ups are on my portfolio.</sub>
@@ -30,7 +40,7 @@
 <!-- EXTRA SECTION-->
 <h3>Extra ✨</h3>
 <ul style="list-style: none; padding: 0;">
-    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/LeadGeneration" style="color: white;"><b>Boondly CRM</b></a>: lead generation CRM with Google Places search, email outreach and an AI assistant you can ask in plain language. <a href="https://lead-generation-ivory-psi.vercel.app">Live demo</a></li>
+    <li style="margin-top: 10px; font-size: 18px;"><a href="https://github.com/Bernardbyy/LeadGeneration" style="color: white;"><b>Boondly CRM</b></a>: lead generation CRM with Google Places search, email outreach and an AI assistant you can ask in plain language.<br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" height="22" /></li>
 </ul>
 
 <h3 align="left">Connect with me:</h3>
@@ -40,36 +50,49 @@
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
-<h3>AI & Agents</h3>
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" /> Python
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40" /> PyTorch
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" alt="Hugging Face" width="40" height="40" /> Hugging Face
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ollama/ollama-original.svg" alt="Ollama" width="40" height="40" /> Ollama
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claude/claude-original.svg" alt="Claude" width="40" height="40" /> Claude
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="40" height="40" /> OpenCV
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="40" height="40" /> Scikit-learn
-</p>
-<p>LangGraph · CrewAI · OpenAI · Langfuse · RAG · Whisper</p>
+<h4>AI &amp; Agents</h4>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" /><br><sub>Python</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="40" height="40" /><br><sub>PyTorch</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" alt="Hugging Face" title="Hugging Face" width="40" height="40" /><br><sub>Hugging&nbsp;Face</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ollama-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ollama/ollama-original.svg" alt="Ollama" title="Ollama" width="40" height="40" /></picture><br><sub>Ollama</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claude/claude-original.svg" alt="Claude" title="Claude" width="40" height="40" /><br><sub>Claude</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/openai-dark.svg" /><img src="assets/icons/openai-light.svg" alt="OpenAI" title="OpenAI" width="40" height="40" /></picture><br><sub>OpenAI</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langgraph-dark.svg" /><img src="assets/icons/langgraph-light.svg" alt="LangGraph" title="LangGraph" width="40" height="40" /></picture><br><sub>LangGraph</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/crewai-dark.svg" /><img src="assets/icons/crewai-light.svg" alt="CrewAI" title="CrewAI" width="40" height="40" /></picture><br><sub>CrewAI</sub></td>
+    <td align="center" width="96"><img src="assets/icons/langfuse.svg" alt="Langfuse" title="Langfuse" width="40" height="40" /><br><sub>Langfuse</sub></td>
+    <td align="center" width="96"><img src="assets/icons/rag.svg" alt="RAG" title="RAG" width="40" height="40" /><br><sub>RAG</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/openai-dark.svg" /><img src="assets/icons/openai-light.svg" alt="Whisper" title="Whisper" width="40" height="40" /></picture><br><sub>Whisper</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="40" height="40" /><br><sub>OpenCV</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" title="Scikit-learn" width="40" height="40" /><br><sub>Scikit‑learn</sub></td>
+  </tr>
+</table>
 
-<h3>Backend & Cloud</h3>
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40" /> FastAPI
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40" /> Docker
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="40" height="40" /> Azure
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="40" height="40" /> Google Cloud
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40" /> Git
-</p>
+<h4>Backend &amp; Cloud</h4>
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="40" height="40" /><br><sub>FastAPI</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40" /><br><sub>Docker</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="40" height="40" /><br><sub>Azure</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="40" height="40" /><br><sub>Google&nbsp;Cloud</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40" /><br><sub>Git</sub></td>
+  </tr>
+</table>
 
-<h3>Web & Data</h3>
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40" /> Next.js
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40" /> React
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" /> JavaScript
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" /> Pandas
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40" /> MySQL
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="Kafka" width="40" height="40" /> Kafka
-</p>
+<h4>Web &amp; Data</h4>
+<table>
+  <tr>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="40" height="40" /></picture><br><sub>Next.js</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="40" height="40" /><br><sub>React</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40" /><br><sub>JavaScript</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/pandas-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" title="Pandas" width="40" height="40" /></picture><br><sub>Pandas</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mysql-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40" /></picture><br><sub>MySQL</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/kafka-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="Kafka" title="Kafka" width="40" height="40" /></picture><br><sub>Kafka</sub></td>
+  </tr>
+</table>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bernardbyy&show_icons=true&locale=en" alt="bernardbyy" /></p>
 
