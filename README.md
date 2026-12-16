@@ -65,6 +65,7 @@
     <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langgraph-dark.svg" /><img src="assets/icons/langgraph-light.svg" alt="LangGraph" title="LangGraph" width="40" height="40" /></picture><br><sub>LangGraph</sub></td>
   </tr>
   <tr>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langchain-dark.svg" /><img src="assets/icons/langchain-light.svg" alt="LangChain" title="LangChain" width="40" height="40" /></picture><br><sub>LangChain</sub></td>
     <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/crewai-dark.svg" /><img src="assets/icons/crewai-light.svg" alt="CrewAI" title="CrewAI" width="40" height="40" /></picture><br><sub>CrewAI</sub></td>
     <td align="center" width="96"><img src="assets/icons/langfuse.svg" alt="Langfuse" title="Langfuse" width="40" height="40" /><br><sub>Langfuse</sub></td>
     <td align="center" width="96"><img src="assets/icons/rag.svg" alt="RAG" title="RAG" width="40" height="40" /><br><sub>RAG</sub></td>
