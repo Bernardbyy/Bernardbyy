@@ -56,19 +56,25 @@
 <h4>AI &amp; Agents</h4>
 <table>
   <tr>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langchain-dark.svg" /><img src="assets/icons/langchain-light.svg" alt="LangChain" title="LangChain" width="40" height="40" /></picture><br><sub>LangChain</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langgraph-dark.svg" /><img src="assets/icons/langgraph-light.svg" alt="LangGraph" title="LangGraph" width="40" height="40" /></picture><br><sub>LangGraph</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langsmith-dark.svg" /><img src="assets/icons/langsmith-light.svg" alt="LangSmith" title="LangSmith" width="40" height="40" /></picture><br><sub>LangSmith</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/openai-dark.svg" /><img src="assets/icons/openai-light.svg" alt="OpenAI" title="OpenAI" width="40" height="40" /></picture><br><sub>OpenAI</sub></td>
+    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claude/claude-original.svg" alt="Claude" title="Claude" width="40" height="40" /><br><sub>Claude</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ollama-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ollama/ollama-original.svg" alt="Ollama" title="Ollama" width="40" height="40" /></picture><br><sub>Ollama</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/typesafe-dark.svg" /><img src="assets/icons/typesafe-light.svg" alt="TypeSafe" title="TypeSafe" width="40" height="40" /></picture><br><sub>TypeSafe</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/crewai-dark.svg" /><img src="assets/icons/crewai-light.svg" alt="CrewAI" title="CrewAI" width="40" height="40" /></picture><br><sub>CrewAI</sub></td>
+    <td align="center" width="96"><img src="assets/icons/n8n.svg" alt="n8n" title="n8n" width="40" height="40" /><br><sub>n8n</sub></td>
+    <td align="center" width="96"><img src="assets/icons/langfuse.svg" alt="Langfuse" title="Langfuse" width="40" height="40" /><br><sub>Langfuse</sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/openrouter-dark.svg" /><img src="assets/icons/openrouter-light.svg" alt="OpenRouter" title="OpenRouter" width="40" height="40" /></picture><br><sub>OpenRouter</sub></td>
+    <td align="center" width="96"><img src="assets/icons/rag.svg" alt="RAG" title="RAG" width="40" height="40" /><br><sub>RAG</sub></td>
+  </tr>
+  <tr>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" /><br><sub>Python</sub></td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="40" height="40" /><br><sub>PyTorch</sub></td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" alt="Hugging Face" title="Hugging Face" width="40" height="40" /><br><sub>Hugging&nbsp;Face</sub></td>
-    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ollama-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ollama/ollama-original.svg" alt="Ollama" title="Ollama" width="40" height="40" /></picture><br><sub>Ollama</sub></td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claude/claude-original.svg" alt="Claude" title="Claude" width="40" height="40" /><br><sub>Claude</sub></td>
-    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/openai-dark.svg" /><img src="assets/icons/openai-light.svg" alt="OpenAI" title="OpenAI" width="40" height="40" /></picture><br><sub>OpenAI</sub></td>
-    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langgraph-dark.svg" /><img src="assets/icons/langgraph-light.svg" alt="LangGraph" title="LangGraph" width="40" height="40" /></picture><br><sub>LangGraph</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langchain-dark.svg" /><img src="assets/icons/langchain-light.svg" alt="LangChain" title="LangChain" width="40" height="40" /></picture><br><sub>LangChain</sub></td>
-    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/crewai-dark.svg" /><img src="assets/icons/crewai-light.svg" alt="CrewAI" title="CrewAI" width="40" height="40" /></picture><br><sub>CrewAI</sub></td>
-    <td align="center" width="96"><img src="assets/icons/langfuse.svg" alt="Langfuse" title="Langfuse" width="40" height="40" /><br><sub>Langfuse</sub></td>
-    <td align="center" width="96"><img src="assets/icons/rag.svg" alt="RAG" title="RAG" width="40" height="40" /><br><sub>RAG</sub></td>
     <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/openai-dark.svg" /><img src="assets/icons/openai-light.svg" alt="Whisper" title="Whisper" width="40" height="40" /></picture><br><sub>Whisper</sub></td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="40" height="40" /><br><sub>OpenCV</sub></td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" title="Scikit-learn" width="40" height="40" /><br><sub>Scikit‑learn</sub></td>
