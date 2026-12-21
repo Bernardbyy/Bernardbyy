@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **bernardbyy@gmail.com**
 
-- 🌐 Portfolio: **[bernardbyy.github.io/PortfolioWebsite](https://bernardbyy.github.io/PortfolioWebsite/)**
+- 🌐 Portfolio: **[bernardbyy.github.io](https://bernardbyy.github.io/)**
 
 <!-- Adding My Projects Section -->
 <h2 style="color: #ff4757; margin-top: 20px;">📁 My Projects</h2>
@@ -37,7 +37,7 @@
     <li style="margin-top: 10px; font-size: 18px;"><b>eKYC Document Detector</b>: replaced template matching for ID documents across 7 document types. Inference went from 808 ms to 99 ms, with 45% fewer false rejections.<br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" height="22" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" height="22" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="22" /> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ultralytics-dark.svg" /><img src="assets/icons/ultralytics-light.svg" alt="YOLOv11 (Ultralytics)" title="YOLOv11 (Ultralytics)" width="22" height="22" /></picture> <img src="assets/icons/falcon.svg" alt="Falcon" title="Falcon" width="22" height="22" /></li>
 </ul>
 
-<sub>Most of these were built for employers and clients, so their code is private. Write-ups are on <a href="https://bernardbyy.github.io/PortfolioWebsite/">my portfolio</a>.</sub>
+<sub>Most of these were built for employers and clients, so their code is private. Write-ups are on <a href="https://bernardbyy.github.io/">my portfolio</a>.</sub>
 
 <!-- EXTRA SECTION-->
 <h3>Extra ✨</h3>
